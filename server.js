@@ -5,7 +5,7 @@ const http = require("http");
 const { Server } = require("socket.io");
 const mongoose = require("mongoose");
 const cors = require("cors");
-
+// this is for the educational purposes
 const app = express();
 //app.use(cors());
 app.use(
